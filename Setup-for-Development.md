@@ -5,7 +5,7 @@
 
 # Clone this repository
 ```bash
-$ git clone https://github.com/mdgspace/github-slack-bot.git
+$ git clone https://github.com/BURG3R5/github-slack-bot.git
 $ cd github-slack-bot
 ```
 
